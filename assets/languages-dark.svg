@@ -3,11 +3,11 @@
 <g font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
   <text x="56" y="62" font-size="19" letter-spacing="5" fill="#88C0D0">LANGUAGES</text>
   <text x="1144" y="62" font-size="21" text-anchor="end" fill="#D8DEE9">across 19 public repositories</text>
-  <rect x="56.0" y="94" width="757.7" height="12" rx="4" fill="#88C0D0"/><rect x="817.7" y="94" width="138.3" height="12" rx="4" fill="#81A1C1"/><rect x="960.0" y="94" width="73.0" height="12" rx="4" fill="#5E81AC"/><rect x="1037.0" y="94" width="31.4" height="12" rx="4" fill="#8FBCBB"/><rect x="1072.4" y="94" width="21.7" height="12" rx="4" fill="#A3BE8C"/><rect x="1098.1" y="94" width="10.7" height="12" rx="4" fill="#EBCB8B"/><rect x="1112.8" y="94" width="31.2" height="12" rx="4" fill="#616E88"/>
+  <rect x="56.0" y="94" width="758.6" height="12" rx="4" fill="#88C0D0"/><rect x="818.6" y="94" width="137.9" height="12" rx="4" fill="#81A1C1"/><rect x="960.5" y="94" width="72.8" height="12" rx="4" fill="#5E81AC"/><rect x="1037.3" y="94" width="31.3" height="12" rx="4" fill="#8FBCBB"/><rect x="1072.6" y="94" width="21.6" height="12" rx="4" fill="#A3BE8C"/><rect x="1098.2" y="94" width="10.7" height="12" rx="4" fill="#EBCB8B"/><rect x="1112.9" y="94" width="31.1" height="12" rx="4" fill="#616E88"/>
   <circle cx="63" cy="153" r="7" fill="#88C0D0"/>
-  <text x="80" y="160" font-size="22" fill="#ECEFF4">Python <tspan fill="#616E88" font-size="19">71.2%</tspan></text><circle cx="335" cy="153" r="7" fill="#81A1C1"/>
+  <text x="80" y="160" font-size="22" fill="#ECEFF4">Python <tspan fill="#616E88" font-size="19">71.3%</tspan></text><circle cx="335" cy="153" r="7" fill="#81A1C1"/>
   <text x="352" y="160" font-size="22" fill="#ECEFF4">JavaScript <tspan fill="#616E88" font-size="19">13.0%</tspan></text><circle cx="607" cy="153" r="7" fill="#5E81AC"/>
-  <text x="624" y="160" font-size="22" fill="#ECEFF4">TypeScript <tspan fill="#616E88" font-size="19">6.9%</tspan></text><circle cx="879" cy="153" r="7" fill="#8FBCBB"/>
+  <text x="624" y="160" font-size="22" fill="#ECEFF4">TypeScript <tspan fill="#616E88" font-size="19">6.8%</tspan></text><circle cx="879" cy="153" r="7" fill="#8FBCBB"/>
   <text x="896" y="160" font-size="22" fill="#ECEFF4">QML <tspan fill="#616E88" font-size="19">2.9%</tspan></text><circle cx="63" cy="199" r="7" fill="#A3BE8C"/>
   <text x="80" y="206" font-size="22" fill="#ECEFF4">Shell <tspan fill="#616E88" font-size="19">2.0%</tspan></text><circle cx="335" cy="199" r="7" fill="#EBCB8B"/>
   <text x="352" y="206" font-size="22" fill="#ECEFF4">C++ <tspan fill="#616E88" font-size="19">1.0%</tspan></text><circle cx="607" cy="199" r="7" fill="#616E88"/>
